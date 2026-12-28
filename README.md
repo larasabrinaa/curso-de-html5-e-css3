@@ -24,18 +24,37 @@ Parte dos códigos e atividades segue os exemplos e propostas das aulas, mas tam
 
 ---
 
+## 🌐 Sites, plataformas e materiais baixados ao longo do curso
+
+Ao decorrer das aulas e módulos, vários recursos, plataformas e arquivos de apoio são acessados ou baixados:
+
+* **Plataformas do curso:**
+  * **YouTube (`Curso em Vídeo`)** — Playlist das aulas gratuitas
+  * **Portal Curso em Vídeo** — Materiais de apoio, organização dos módulos e informações do curso
+* **Ferramentas e ambientes baixados:**
+  * **Visual Studio Code** — Instalador do editor e extensões configuradas nas aulas iniciais
+  * **Google Chrome** — Navegador para testes e ferramentas de inspeção
+* **Arquivos e sites de apoio usados nas aulas *(preencher / atualizar conforme o avanço)*:**
+  * **PDFs / Apostilas / Materiais das aulas** — *(ex.: materiais de apoio e imagens de exercícios baixados durante o curso)*
+  * **Bancos de imagens, ícones, fontes ou assets externos** — *(adicione aqui os sites ou pacotes específicos que você baixar para cada exercício ou desafio, como imagens, ícones ou fontes)*
+
+---
+
 ## 📂 Estrutura do repositório *(em evolução)*
 
-As pastas estão organizadas por módulo, separando **Desafios** e **Exercícios** de cada etapa, e acompanham o avanço do curso:
+A estrutura está organizada por área (**HTML** e **CSS**), depois separada em **desafios** e **exercicios**, e por fim dividida em **modulo-01** e **modulo-02**:
 
-* `modulo-01/`
-  * `exercicios/` — Exercícios práticos desenvolvidos nas aulas do módulo
-  * `desafios/` — Desafios propostos para fixação do conteúdo
-* `modulo-02/` *(em breve / em andamento)*
-  * `exercicios/`
+* `html e css/`
   * `desafios/`
+    * `modulo-01/`
+    * `modulo-02/` 
+    * `modulo-03/` *(em breve / em andamento)*
+  * `exercicios/`
+    * `modulo-01/`
+    * `modulo-02/`
+    * `modulo-03/` *(em breve / em andamento)*
 
-*(A estrutura pode recebe novas pastas de módulos e ajustes conforme o curso avança.)*
+*(A estrutura pode recebe novos módulos e ajustes conforme o curso avança.)*
 
 ---
 
