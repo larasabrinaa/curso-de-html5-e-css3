@@ -16,10 +16,11 @@ Parte dos códigos e atividades segue os exemplos e propostas das aulas, mas tam
 
 ## 🛠️ Tecnologias e ferramentas
 
-* **HTML5** — Estrutura semântica de páginas e conteúdos web
-* **CSS3** — Estilização, cores, tipografia, layout e responsividade
-* **Git e GitHub** — Versionamento de código e registro da evolução dos estudos
-* **Editor de código** — Ambiente utilizado para escrever e testar os arquivos (ex.: VS Code)
+* **HTML5** — Estruturação semântica de páginas, textos, imagens, áudios, vídeos e elementos web
+* **CSS3** — Estilização visual, tipografia, cores, layouts e responsividade
+* **Visual Studio Code (VS Code)** — Editor de código principal utilizado nas aulas e extensões de apoio
+* **Google Chrome** — Navegador utilizado para visualizar, testar e inspecionar os sites
+* **Git e GitHub** — Controle de versão e publicação da evolução do repositório
 
 ---
 
@@ -33,15 +34,15 @@ As pastas estão organizadas por módulo, separando **Desafios** e **Exercícios
 * `modulo-02/` *(em breve / em andamento)*
   * `exercicios/`
   * `desafios/`
-* `anotacoes/` *(opcional)* — Resumos e referências rápidas de tags e propriedades
 
-*(A estrutura pode receber novas pastas de módulos e ajustes conforme o curso avança.)*
+*(A estrutura pode recebe novas pastas de módulos e ajustes conforme o curso avança.)*
 
 ---
 
 ## 🚧 Próximos passos
 
 * [ ] Avançar nas aulas, exercícios e desafios da playlist
+* [ ] Registrar os materiais, sites e arquivos baixados em cada etapa
 * [ ] Praticar estilização avançada, posicionamento e responsividade em CSS3
 * [ ] Organizar e documentar os exercícios e desafios concluídos em cada módulo
 * [ ] Criar variações e projetos próprios baseados no conteúdo estudado
